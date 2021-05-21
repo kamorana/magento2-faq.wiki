@@ -1,6 +1,6 @@
 # Magento 2 graphql examples for categories
 
-## Categories
+## Overview
 * Get Category List using GraphQL in Magento 2
 * Get Category Product Collection in GraphQL
 * Get Layered Navigation Data in GraphQL
