@@ -1,4 +1,4 @@
-# Products
+# Overview
 * Get Simple Products in GraphQL
 
 ### Get Simple Products in GraphQL
